@@ -1,0 +1,16 @@
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\bin\Debug\net10.0-windows\The Useless Button.exe
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\bin\Debug\net10.0-windows\The Useless Button.deps.json
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\bin\Debug\net10.0-windows\The Useless Button.runtimeconfig.json
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\bin\Debug\net10.0-windows\The Useless Button.dll
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\bin\Debug\net10.0-windows\The Useless Button.pdb
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The_Useless_Button.Form1.resources
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.csproj.GenerateResource.cache
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.AssemblyInfoInputs.cache
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.AssemblyInfo.cs
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.csproj.CoreCompileInputs.cache
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.dll
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\refint\The Useless Button.dll
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.pdb
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\The Useless Button.genruntimeconfig.cache
+C:\Users\Holden\Desktop\The Useless Button\The Useless Button\obj\Debug\net10.0-windows\ref\The Useless Button.dll
